@@ -1,0 +1,159 @@
+.zebo{
+    width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+.zzz{
+    width: 50px;
+    height: 50px;
+    background-color: orange;
+    border-radius: 10px;
+}
+.zebo2{
+    width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+.zzz{
+     width: 50px;
+    height: 50px;
+    background-color: orange;
+    border-radius: 10px;
+}
+.sss{
+     width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+}
+.zzz{
+     width: 50px;
+    height: 50px;
+    background-color: orange;
+    border-radius: 10px;
+}
+.aaa{
+     width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap:20px;
+    padding:20px;
+}
+.ddd{
+    width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+.fff{
+     width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    margin-left: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+.ggg{
+    width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+.hhh{
+    width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: space-between;
+}
+.jjj{
+    
+   width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+.kkk{
+     width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    padding-top: 10px;
+}
+.lll{
+    width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    padding-top: 10px;
+    justify-content: center;
+}
+.xxx{
+     width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    padding-top: 10px;
+    justify-content: space-around;
+
+}
+
+.bbb{
+     width: 240px;
+    height: 240px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    padding-top: 10px;
+    justify-content: space-between;
+}
+.zebo12{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px ;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
